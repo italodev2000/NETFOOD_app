@@ -1,0 +1,1 @@
+ C:\\Projetos_faculdade\\flutter\\app_projeto_netfood\\NETFOOD_APP\\.dart_tool\\flutter_build\\a9a350d8dc45d62a2ecec63192a79278\\native_assets.json: 

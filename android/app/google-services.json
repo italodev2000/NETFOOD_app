@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "502972611918",
+    "project_id": "netfood-bd",
+    "storage_bucket": "netfood-bd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:502972611918:android:7e1c6c56777d3cc603f21f",
+        "android_client_info": {
+          "package_name": "com.example.meu_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCCBiZFZPi-78e6ZwY4IrgR2OZUn2UaXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
